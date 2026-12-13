@@ -50,7 +50,7 @@ Q.E.D. on the carrier. No free integer remains.
 
 ## 2. Kernel theorem
 
-Any su(2)-equivariant endomorphism is block-scalar on isotypics (Schur). Polynomials in C are equivariant.
+By Schur's lemma, a su(2)-equivariant endomorphism acts on each isotypic sector as a matrix on the multiplicity space tensored with the identity on V_J. Polynomials in C are scalar on each entire isotypic sector.
 
     K = (C - 6I)(C - 30I).
 
